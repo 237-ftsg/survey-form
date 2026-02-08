@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Survey Form</title>
+</head>
+<body>
+    <header>
+        <h1 id="title">Griotys Academy Survey Form</h1>
+        <h2 id = "about">griotys academy is an E-learnig startup in cameroon currently based in Yaounde and Douala.</h2>
+        <p id = "description">thank you for helping us improve our platform.</p>
+    </header>
+    <main>
+        <form id = "survey-form">
+            <div class="bio">
+                <label id="name-label" for = "name">Name(required)</label>
+                <input required type = "text" id = "name" placeholder="enter your name"/><br>
+                <label id="email-label" for = "email">Email(required)</label>
+                <input required type = "email" id = "email" placeholder="enter your email" /><br>
+                <label id="number-label" for="number">Age(optional)</label>
+                <input type="number" name="" id="number" max="100" min = "10"placeholder="Age">
+            </div>
+            <div class="bio">
+                <p>what is your current role from these options?</p>
+                <select name="role" id="droptdown" required>
+                    <option value="" disabled selected>Select your status</option>
+                    <option value="student">Student</option>
+                    <option value="full-time">Working Full Time</option>
+                    <option value="part-time">Working Part Time</option>
+                    <option value="jobless">Jobless</option>
+                </select>
+            </div>
+            <div class="bio">
+                <p>choose your best programming language</p>
+                <input type="radio" id="javascript" name="pl"> 
+                <label for="javascript">JavaScript</label>
+                <input type="radio" id="python" name="pl"> 
+                <label for="python">Python</label>
+                <input type="radio" id="php" name="pl">
+                <label for="php">Php</label>
+            </div>
+            <div class="bio">
+                <p>how did you know about us?</p>
+                <input id="youtube" type="checkbox" name="ads" value="youtube">
+                <label for="youtube">Youtube</label>
+                
+                <input id="instagram" type="checkbox" name="ads" value="instagram">
+                <label for="instagram">Instagram</label>
+                
+                <input id="tiktok" type="checkbox" name="ads" value="tiktok">
+                <label for="tiktok">Tiktok</label>
+                
+                <input id="facebook" type="checkbox" name="ads" value="facebook">
+                <label for="facebook">Facebook</label>
+            </div>
+            <div class="comments">
+                <p>any comments or suggestions?</p>
+                <textarea placeholder="enter your comment..." cols="30" rows="10"></textarea>
+            </div>
+            <button type="submit">Submit</button>
+        </form>
+    </main>
+</body>
+</html>
